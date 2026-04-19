@@ -1,0 +1,527 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A001 /* MVVMCleanTemplateApp.swift */ = {isa = PBXBuildFile; fileRef = F001; };
+		A002 /* User.swift */ = {isa = PBXBuildFile; fileRef = F002; };
+		A003 /* UserRepositoryProtocol.swift */ = {isa = PBXBuildFile; fileRef = F003; };
+		A004 /* UserUseCases.swift */ = {isa = PBXBuildFile; fileRef = F004; };
+		A005 /* UserDTO.swift */ = {isa = PBXBuildFile; fileRef = F005; };
+		A006 /* UserDataSources.swift */ = {isa = PBXBuildFile; fileRef = F006; };
+		A007 /* UserRepositoryImpl.swift */ = {isa = PBXBuildFile; fileRef = F007; };
+		A008 /* UserListViewModel.swift */ = {isa = PBXBuildFile; fileRef = F008; };
+		A009 /* UserListView.swift */ = {isa = PBXBuildFile; fileRef = F009; };
+		A010 /* UserDetailViewModel.swift */ = {isa = PBXBuildFile; fileRef = F010; };
+		A011 /* UserDetailView.swift */ = {isa = PBXBuildFile; fileRef = F011; };
+		A012 /* DIContainer.swift */ = {isa = PBXBuildFile; fileRef = F012; };
+		A013 /* UserDomainTests.swift */ = {isa = PBXBuildFile; fileRef = F013; };
+		A014 /* UserListViewModelTests.swift */ = {isa = PBXBuildFile; fileRef = F014; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F001 /* MVVMCleanTemplateApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MVVMCleanTemplateApp.swift; sourceTree = "<group>"; };
+		F002 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		F003 /* UserRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRepositoryProtocol.swift; sourceTree = "<group>"; };
+		F004 /* UserUseCases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserUseCases.swift; sourceTree = "<group>"; };
+		F005 /* UserDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDTO.swift; sourceTree = "<group>"; };
+		F006 /* UserDataSources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDataSources.swift; sourceTree = "<group>"; };
+		F007 /* UserRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRepositoryImpl.swift; sourceTree = "<group>"; };
+		F008 /* UserListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListViewModel.swift; sourceTree = "<group>"; };
+		F009 /* UserListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListView.swift; sourceTree = "<group>"; };
+		F010 /* UserDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDetailViewModel.swift; sourceTree = "<group>"; };
+		F011 /* UserDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDetailView.swift; sourceTree = "<group>"; };
+		F012 /* DIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainer.swift; sourceTree = "<group>"; };
+		F013 /* UserDomainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDomainTests.swift; sourceTree = "<group>"; };
+		F014 /* UserListViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListViewModelTests.swift; sourceTree = "<group>"; };
+		PROD /* MVVMCleanTemplate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MVVMCleanTemplate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		TEST /* MVVMCleanTemplateTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MVVMCleanTemplateTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		ROOT = {
+			isa = PBXGroup;
+			children = (
+				GAPP /* MVVMCleanTemplate */,
+				GTST /* MVVMCleanTemplateTests */,
+				GPRD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GPRD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PROD /* MVVMCleanTemplate.app */,
+				TEST /* MVVMCleanTemplateTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GAPP /* MVVMCleanTemplate */ = {
+			isa = PBXGroup;
+			children = (
+				GAPPENTRY /* App */,
+				GDOM /* Domain */,
+				GDAT /* Data */,
+				GPRES /* Presentation */,
+				GCORE /* Core */,
+			);
+			path = MVVMCleanTemplate;
+			sourceTree = "<group>";
+		};
+		GAPPENTRY /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F001 /* MVVMCleanTemplateApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		GDOM /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				GDOME /* Entities */,
+				GDOMR /* Repositories */,
+				GDOMU /* UseCases */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		GDOME /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				F002 /* User.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		GDOMR /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				F003 /* UserRepositoryProtocol.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		GDOMU /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				F004 /* UserUseCases.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		GDAT /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				GDATDS /* DataSources */,
+				GDATR /* Repositories */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		GDATDS /* DataSources */ = {
+			isa = PBXGroup;
+			children = (
+				F005 /* UserDTO.swift */,
+				F006 /* UserDataSources.swift */,
+			);
+			path = DataSources;
+			sourceTree = "<group>";
+		};
+		GDATR /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				F007 /* UserRepositoryImpl.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		GPRES /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				GPRESL /* UserList */,
+				GPRESD /* UserDetail */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		GPRESL /* UserList */ = {
+			isa = PBXGroup;
+			children = (
+				F008 /* UserListViewModel.swift */,
+				F009 /* UserListView.swift */,
+			);
+			path = UserList;
+			sourceTree = "<group>";
+		};
+		GPRESD /* UserDetail */ = {
+			isa = PBXGroup;
+			children = (
+				F010 /* UserDetailViewModel.swift */,
+				F011 /* UserDetailView.swift */,
+			);
+			path = UserDetail;
+			sourceTree = "<group>";
+		};
+		GCORE /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				F012 /* DIContainer.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		GTST /* MVVMCleanTemplateTests */ = {
+			isa = PBXGroup;
+			children = (
+				GTSTD /* DomainTests */,
+				GTSTP /* PresentationTests */,
+			);
+			path = MVVMCleanTemplateTests;
+			sourceTree = "<group>";
+		};
+		GTSTD /* DomainTests */ = {
+			isa = PBXGroup;
+			children = (
+				F013 /* UserDomainTests.swift */,
+			);
+			path = DomainTests;
+			sourceTree = "<group>";
+		};
+		GTSTP /* PresentationTests */ = {
+			isa = PBXGroup;
+			children = (
+				F014 /* UserListViewModelTests.swift */,
+			);
+			path = PresentationTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TAPP /* MVVMCleanTemplate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCAPP;
+			buildPhases = (
+				BSAPP /* Sources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = MVVMCleanTemplate;
+			productName = MVVMCleanTemplate;
+			productReference = PROD /* MVVMCleanTemplate.app */;
+			productType = "com.apple.product-type.application";
+		};
+		TTST /* MVVMCleanTemplateTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCTST;
+			buildPhases = (
+				BSTST /* Sources */,
+			);
+			buildRules = ();
+			dependencies = (
+				TDEP /* PBXTargetDependency */,
+			);
+			name = MVVMCleanTemplateTests;
+			productName = MVVMCleanTemplateTests;
+			productReference = TEST /* MVVMCleanTemplateTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJ /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				TargetAttributes = {
+					TAPP = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					TTST = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = TAPP;
+					};
+				};
+			};
+			buildConfigurationList = BCPROJ;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ROOT;
+			productRefGroup = GPRD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TAPP /* MVVMCleanTemplate */,
+				TTST /* MVVMCleanTemplateTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BSAPP /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A001 /* MVVMCleanTemplateApp.swift */,
+				A002 /* User.swift */,
+				A003 /* UserRepositoryProtocol.swift */,
+				A004 /* UserUseCases.swift */,
+				A005 /* UserDTO.swift */,
+				A006 /* UserDataSources.swift */,
+				A007 /* UserRepositoryImpl.swift */,
+				A008 /* UserListViewModel.swift */,
+				A009 /* UserListView.swift */,
+				A010 /* UserDetailViewModel.swift */,
+				A011 /* UserDetailView.swift */,
+				A012 /* DIContainer.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BSTST /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A013 /* UserDomainTests.swift */,
+				A014 /* UserListViewModelTests.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		TDEP = {
+			isa = PBXTargetDependency;
+			target = TAPP /* MVVMCleanTemplate */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BCAPP_DBG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.isaacraja.MVVMCleanTemplate;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BCAPP_REL /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.isaacraja.MVVMCleanTemplate;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BCTST_DBG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.isaacraja.MVVMCleanTemplateTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MVVMCleanTemplate.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MVVMCleanTemplate";
+			};
+			name = Debug;
+		};
+		BCTST_REL /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.isaacraja.MVVMCleanTemplateTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MVVMCleanTemplate.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MVVMCleanTemplate";
+			};
+			name = Release;
+		};
+		BCPROJ_DBG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BCPROJ_REL /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BCPROJ /* Build configuration list for PBXProject */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCPROJ_DBG /* Debug */,
+				BCPROJ_REL /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCAPP /* Build configuration list for app target */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCAPP_DBG /* Debug */,
+				BCAPP_REL /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCTST /* Build configuration list for test target */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCTST_DBG /* Debug */,
+				BCTST_REL /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = PROJ /* Project object */;
+}
